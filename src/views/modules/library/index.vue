@@ -82,9 +82,9 @@
 </template>
 <script>
 import StatisticCardHorizontal from '@core/components/statistics-cards/StatisticCardHorizontal.vue'
+import Resource from '@/api/resource'
 import Books from './Books.vue'
 import BookCategory from './BookCategory.vue'
-import Resource from '@/api/resource'
 
 export default {
   components: {

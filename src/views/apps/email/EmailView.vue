@@ -167,9 +167,9 @@ import {
 } from 'bootstrap-vue'
 import VuePerfectScrollbar from 'vue-perfect-scrollbar'
 import { ref, watch } from '@vue/composition-api'
+import Resource from '@/api/resource'
 import useEmail from './useEmail'
 import EmailMessageCard from './EmailMessageCard.vue'
-import Resource from '@/api/resource'
 
 export default {
   components: {

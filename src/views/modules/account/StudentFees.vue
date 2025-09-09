@@ -168,10 +168,10 @@ import {
 import Ripple from 'vue-ripple-directive'
 import checkPermission from '@/utils/permission'
 import checkRole from '@/utils/role'
+import Resource from '@/api/resource'
 import SchoolFeePayments from './FeePayments/SchoolFeePayments.vue'
 import MakePayment from './FeePayments/partials/MakePayment.vue'
 // import { VueGoodTable } from 'vue-good-table'
-import Resource from '@/api/resource'
 
 export default {
   components: {

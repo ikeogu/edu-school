@@ -169,9 +169,9 @@ import {
 // import SearchBar from './components/SearchBar.vue'
 // import DarkToggler from './components/DarkToggler.vue'
 // import CartDropdown from './components/CartDropdown.vue'
+import Resource from '@/api/resource'
 import NotificationDropdown from './components/NotificationDropdown.vue'
 import UserDropdown from './components/UserDropdown.vue'
-import Resource from '@/api/resource'
 
 export default {
   components: {

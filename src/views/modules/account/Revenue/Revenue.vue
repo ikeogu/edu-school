@@ -52,11 +52,11 @@ import {
 import Ripple from 'vue-ripple-directive'
 import checkPermission from '@/utils/permission'
 // import IncomeExpenses from './IncomeExpenses.vue'
-import AccountStatement from './AccountStatement.vue'
 import Revenue from '@/views/dashboard/admin/components/charts/Revenue.vue'
+import Resource from '@/api/resource'
+import AccountStatement from './AccountStatement.vue'
 // import Debtors from '@/views/dashboard/admin/components/charts/Debtors.vue'
 import Debtors from './Debtors.vue'
-import Resource from '@/api/resource'
 
 export default {
   components: {

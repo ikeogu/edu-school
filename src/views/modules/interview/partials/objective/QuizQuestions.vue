@@ -306,10 +306,9 @@
   </el-row>
 </template>
 <script>
+import Resource from '@/api/resource'
 import StopWatch from '../StopWatch.vue'
 import Calculator from '../Calculator.vue'
-
-import Resource from '@/api/resource'
 
 export default {
   components: { StopWatch, Calculator },

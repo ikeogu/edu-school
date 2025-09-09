@@ -355,8 +355,8 @@
   </div>
 </template>
 <script>
-import StudentsResponses from './StudentsResponses.vue'
 import Resource from '@/api/resource'
+import StudentsResponses from './StudentsResponses.vue'
 
 export default {
   components: { StudentsResponses },

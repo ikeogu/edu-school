@@ -50,11 +50,16 @@
     </el-row> -->
     <div class="box">
       <div class="box-header">
-        <h4 class="box-title">Population Report</h4>
+        <h4 class="box-title">
+          Population Report
+        </h4>
       </div>
       <div class="box-body">
 
-        <el-row :gutter="0" class="panel-group">
+        <el-row
+          :gutter="0"
+          class="panel-group"
+        >
           <highcharts :options="population_analytics" />
         </el-row>
       </div>
@@ -62,12 +67,13 @@
   </div>
 </template>
 <script>
-import CountTo from 'vue-count-to';
-import Resource from '@/api/resource';
-const populationDataFetch = new Resource('report/display-chart');
-const stateLGA= new Resource('get-state-lga');
+import CountTo from 'vue-count-to'
+import Resource from '@/api/resource'
+
+const populationDataFetch = new Resource('report/display-chart')
+const stateLGA = new Resource('get-state-lga')
 export default {
-  components: {CountTo},
+  components: { CountTo },
   props: {
     params: {
       type: Object,
@@ -78,16 +84,7 @@ export default {
       default: () => (''),
     },
   },
-  watch: {
-    $props: {
-      handler() {
-        this.loadChart();
-      },
-      deep: true,
-      immediate: true,
-    },
-  },
-  data(){
+  data() {
     return {
       population_analytics: {
         chart: {
@@ -97,82 +94,87 @@ export default {
             alpha: 0,
             beta: 0,
             depth: 100,
-            viewDistance: 25
+            viewDistance: 25,
           },
           scrollablePlotArea: {
             minWidth: 900,
-            scrollPositionX: 1
+            scrollPositionX: 1,
           },
 
         },
         title: {
-          text: ''
+          text: '',
         },
         subtitle: {
-          text: ''
+          text: '',
         },
         xAxis: {
-          type: 'category',//categories: [],
+          type: 'category', // categories: [],
           labels: {
             skew3d: true,
             style: {
-              fontSize: '14px'
-            }
+              fontSize: '14px',
+            },
           },
           title: {
-            text: 'Schools'
-          }
+            text: 'Schools',
+          },
         },
         yAxis: {
           min: 0,
           max: undefined,
           tickInterval: 50,
           title: {
-            text: 'Population'
+            text: 'Population',
           },
           stackLabels: {
             enabled: true,
             style: {
-                fontWeight: 'bold',
-                color: 'gray'
-            }
-          }
+              fontWeight: 'bold',
+              color: 'gray',
+            },
+          },
         },
         tooltip: {
-            pointFormat: '{series.name}: {point.y}<br/>Total: {point.stackTotal}'
+          pointFormat: '{series.name}: {point.y}<br/>Total: {point.stackTotal}',
         },
         plotOptions: {
           column: {
-              stacking: 'normal',
-              dataLabels: {
-                  enabled: true
-              }
-          }
+            stacking: 'normal',
+            dataLabels: {
+              enabled: true,
+            },
+          },
         },
         series: [
 
         ],
 
-        //colors: ['#063', '#910000'],
+        // colors: ['#063', '#910000'],
         credits: {
-          enabled: false
+          enabled: false,
         },
       },
       lgaPopulationDataArray: [],
 
     }
-
+  },
+  watch: {
+    $props: {
+      handler() {
+        this.loadChart()
+      },
+      deep: true,
+      immediate: true,
+    },
   },
 
-  created()
-  {
-    let role = this.role;
+  created() {
+    const { role } = this
 
-    this.params.category = 'population';
-    this.params.role = role;
-    //this.loadChart();
-
-
+    this.params.category = 'population'
+    this.params.role = role
+    // this.loadChart();
   },
 
   methods: {
@@ -191,34 +193,22 @@ export default {
     //   this.population_analytics.subtitle.text = data.subtitle;
     //   this.population_analytics.title.text = data.title;
 
-
-
     // },
-    loadChart:function(event) {
-
-      let app = this;
-      let loader = false;
+    loadChart(event) {
+      const app = this
+      const loader = false
       populationDataFetch.list(app.params, loader)
-      .then(response => {
-        //console.log(response);
-        app.population_analytics.series = response.series;
-        app.population_analytics.subtitle.text = response.subtitle;
-        app.population_analytics.title.text = response.title;
-        app.lgaPopulationDataArray = response.lgaPopulationDataArray;
-      });
-
-
-
-
-
+        .then(response => {
+        // console.log(response);
+          app.population_analytics.series = response.series
+          app.population_analytics.subtitle.text = response.subtitle
+          app.population_analytics.title.text = response.title
+          app.lgaPopulationDataArray = response.lgaPopulationDataArray
+        })
     },
 
-
-
-  }
+  },
 
 }
-
-
 
 </script>

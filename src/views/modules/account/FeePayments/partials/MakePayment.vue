@@ -138,10 +138,10 @@ import {
   BSidebar, BRow, BCol, BFormGroup, BButton,
 } from 'bootstrap-vue'
 import Ripple from 'vue-ripple-directive'
-import CardPayment from './CardPayment.vue'
 import Resource from '@/api/resource'
 
 import { validEmail } from '@/utils/validate'
+import CardPayment from './CardPayment.vue'
 
 export default {
   components: {

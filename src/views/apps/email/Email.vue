@@ -270,12 +270,12 @@ import { filterTags, formatDateToMonthShort } from '@core/utils/filter'
 // import { useRouter } from '@core/utils/utils'
 // import { useResponsiveAppLeftSidebarVisibility } from '@core/comp-functions/ui/app'
 // import store from '@/store'
+import Resource from '@/api/resource'
 import EmailLeftSidebar from './EmailLeftSidebar.vue'
 import EmailView from './EmailView.vue'
 // import emailStoreModule from './emailStoreModule'
 // import useEmail from './useEmail'
 import EmailCompose from './EmailCompose.vue'
-import Resource from '@/api/resource'
 
 export default {
   components: {

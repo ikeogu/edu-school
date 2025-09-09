@@ -265,8 +265,8 @@
 </template>
 <script>
 import ClassicEditor from '@ckeditor/ckeditor5-build-classic'
-import SetQuiz from './SetQuiz.vue'
 import Resource from '@/api/resource'
+import SetQuiz from './SetQuiz.vue'
 
 export default {
   components: {

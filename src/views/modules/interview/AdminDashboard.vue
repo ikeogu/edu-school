@@ -279,9 +279,9 @@
 </template>
 <script>
 import ClassicEditor from '@ckeditor/ckeditor5-build-classic'
-import SetQuiz from './partials/objective/SetQuiz.vue'
 import Resource from '@/api/resource'
 import Pagination from '@/views/components/Pagination-main/index.vue'
+import SetQuiz from './partials/objective/SetQuiz.vue'
 
 export default {
   components: {

@@ -189,8 +189,8 @@
 // import vMultiselectListbox from 'vue-multiselect-listbox'
 // import 'vue-multiselect-listbox/dist/vue-multi-select-listbox.css'
 import Resource from '@/api/resource'
-import DndList from './partials/DndList.vue'
 import checkPermission from '@/utils/permission' // Permission checking
+import DndList from './partials/DndList.vue'
 
 const teacherClasses = new Resource('attendance/classes')
 const attendanceCreate = new Resource('attendance/create/class')

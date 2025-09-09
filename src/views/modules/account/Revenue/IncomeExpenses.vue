@@ -151,8 +151,8 @@ import {
 } from 'bootstrap-vue'
 import Ripple from 'vue-ripple-directive'
 import checkPermission from '@/utils/permission'
-import CreateIncomeExpenses from './CreateIncomeExpenses.vue'
 import Resource from '@/api/resource'
+import CreateIncomeExpenses from './CreateIncomeExpenses.vue'
 
 export default {
   components: {

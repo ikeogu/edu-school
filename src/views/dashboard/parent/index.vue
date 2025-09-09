@@ -9,8 +9,8 @@
   </div>
 </template>
 <script>
-import Events from './components/UpcomingEvents.vue'
 import MyWards from '@/views/modules/user/parents/Details.vue'
+import Events from './components/UpcomingEvents.vue'
 // import 'fullcalendar/dist/fullcalendar.min.css'
 
 export default {

@@ -236,10 +236,10 @@
 </template>
 <script>
 import CKEditor from 'ckeditor4-vue'
+import Resource from '@/api/resource'
 import StopWatch from '../StopWatch.vue'
 import Calculator from '../Calculator.vue'
 
-import Resource from '@/api/resource'
 // import { VueEditor, Quill } from 'vue2-editor'
 // import { ImageDrop } from 'quill-image-drop-module'
 // import ImageResize from 'quill-image-resize-vue'//'quill-image-resize-module'

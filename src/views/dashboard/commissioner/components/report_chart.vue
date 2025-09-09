@@ -1,30 +1,68 @@
 <template>
   <div class="">
 
-    <el-tabs v-model="activeName"  style="margin-top:15px;" type="border-card">
-      <el-tab-pane  label="Population Chart" key="Population" name="Population">
+    <el-tabs
+      v-model="activeName"
+      style="margin-top:15px;"
+      type="border-card"
+    >
+      <el-tab-pane
+        key="Population"
+        label="Population Chart"
+        name="Population"
+      >
 
         <keep-alive>
-          <population-chart :params="params" :role="role" v-if="activeName=='Population'" type="Population" />
+          <population-chart
+            v-if="activeName=='Population'"
+            :params="params"
+            :role="role"
+            type="Population"
+          />
         </keep-alive>
 
       </el-tab-pane>
-      <el-tab-pane  label="Admission Chart" key="Admission" name="Admission">
+      <el-tab-pane
+        key="Admission"
+        label="Admission Chart"
+        name="Admission"
+      >
 
         <keep-alive>
-          <admission-chart :params="params" :role="role" v-if="activeName=='Admission'" type="Admission" />
+          <admission-chart
+            v-if="activeName=='Admission'"
+            :params="params"
+            :role="role"
+            type="Admission"
+          />
         </keep-alive>
 
       </el-tab-pane>
-      <el-tab-pane  label="Academic Performance" key="Academic" name="Academic">
+      <el-tab-pane
+        key="Academic"
+        label="Academic Performance"
+        name="Academic"
+      >
         <keep-alive>
-          <academic-performance :params="params" v-if="activeName=='Academic'" type="Academic" />
+          <academic-performance
+            v-if="activeName=='Academic'"
+            :params="params"
+            type="Academic"
+          />
         </keep-alive>
 
       </el-tab-pane>
-      <el-tab-pane  label="Attendance Chart" key="Attendance" name="Attendance">
+      <el-tab-pane
+        key="Attendance"
+        label="Attendance Chart"
+        name="Attendance"
+      >
         <keep-alive>
-          <attendance-chart :params="params" v-if="activeName=='Attendance'" type="Attendance" />
+          <attendance-chart
+            v-if="activeName=='Attendance'"
+            :params="params"
+            type="Attendance"
+          />
         </keep-alive>
       </el-tab-pane>
     </el-tabs>
@@ -33,31 +71,29 @@
 </template>
 <script>
 
-  import PopulationChart from './charts/PopulationChart.vue';
-  import AdmissionChart from './charts/AdmissionChart.vue';
-  import AttendanceChart from '../../../attendance/partials/all_attendance';
-  import AcademicPerformance from './charts/AcademicPerformance.vue';
-  export default {
-    props: {
-      params: {
-        type: Object,
-        default: () => ({}),
-      },
+import PopulationChart from './charts/PopulationChart.vue'
+import AdmissionChart from './charts/AdmissionChart.vue'
+import AttendanceChart from '../../../attendance/partials/all_attendance'
+import AcademicPerformance from './charts/AcademicPerformance.vue'
+
+export default {
+  components: {
+    PopulationChart, AdmissionChart, AcademicPerformance, AttendanceChart,
+  },
+  props: {
+    params: {
+      type: Object,
+      default: () => ({}),
     },
-    components: {
-        PopulationChart, AdmissionChart, AcademicPerformance, AttendanceChart
-    },
-    data(){
+  },
+  data() {
+    return {
 
-      return {
+      role: 'commissioner',
+      activeName: 'Population',
 
-        role: 'commissioner',
-        activeName: 'Population',
+    }
+  },
 
-      }
-
-    },
-
-
-  }
+}
 </script>

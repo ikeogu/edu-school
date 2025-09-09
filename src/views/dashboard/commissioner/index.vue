@@ -5,7 +5,13 @@
     <aside>
       <label>Make specific selection for detailed query</label>
       <el-row>
-        <el-col :xs="24" :sm="12" :md="12" class="box-panel-col" style="background: #f0f0f0; padding: 5px;">
+        <el-col
+          :xs="24"
+          :sm="12"
+          :md="12"
+          class="box-panel-col"
+          style="background: #f0f0f0; padding: 5px;"
+        >
           <multiselect
             v-model="params.lga"
             :options="lgas"
@@ -15,7 +21,6 @@
             :searchable="true"
             :close-on-select="true"
             placeholder="Select LGA"
-
           />
           <!-- <el-select v-model="lga_key" placeholder="Select LGA" class="span" @change="fetchSchoolsInLGA">
             <el-option v-for="(lga, index) in lgas" v-bind:value="index" :key="index" :label="lga.name"/>
@@ -26,19 +31,23 @@
       </el-row>
     </aside>
 
-    <report-chart v-if="params.lga" :params="params"/>
+    <report-chart
+      v-if="params.lga"
+      :params="params"
+    />
 
   </div>
 </template>
 <script>
-import DataAnalysis from './components/data_analysis.vue';
-import ReportChart from './components/report_chart.vue';
-import Multiselect from 'vue-multiselect';
-import Resource from '@/api/resource';
-const stateLGA= new Resource('get-state-lga');
+import Multiselect from 'vue-multiselect'
+import Resource from '@/api/resource'
+import DataAnalysis from './components/data_analysis.vue'
+import ReportChart from './components/report_chart.vue'
+
+const stateLGA = new Resource('get-state-lga')
 export default {
   components: {
-   DataAnalysis, ReportChart, Multiselect,
+    DataAnalysis, ReportChart, Multiselect,
   },
   data() {
     return {
@@ -49,22 +58,19 @@ export default {
       params: {
         lga: '',
 
-      }
+      },
     }
   },
   mounted() {
-    this.fetchLGAs();
+    this.fetchLGAs()
   },
   methods: {
-    fetchLGAs()
-    {
-      let app = this;
+    fetchLGAs() {
+      const app = this
       stateLGA.list()
-      .then(response => {
-        app.lgas = response;
-
-      })
-
+        .then(response => {
+          app.lgas = response
+        })
     },
     // fetchSchoolsInLGA()
     // {
@@ -76,5 +82,5 @@ export default {
     //   //app.fetchSubjectTeachers();
     // },
   },
-};
+}
 </script>

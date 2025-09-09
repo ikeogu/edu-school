@@ -11,10 +11,9 @@
   </div>
 </template>
 <script>
+import Resource from '@/api/resource'
 import DataAnalysis from './components/data_analysis.vue'
 import OtherDashboardComponents from './components/other_dashboard_components.vue'
-
-import Resource from '@/api/resource'
 
 const dataAnalysisResource = new Resource('dashboard/student')
 export default {

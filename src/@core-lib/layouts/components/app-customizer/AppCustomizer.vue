@@ -225,8 +225,8 @@ import {
 } from 'bootstrap-vue'
 // import vSelect from 'vue-select'
 import VuePerfectScrollbar from 'vue-perfect-scrollbar'
-import useAppCustomizer from './useAppCustomizer'
 import Resource from '@/api/resource'
+import useAppCustomizer from './useAppCustomizer'
 
 export default {
   components: {

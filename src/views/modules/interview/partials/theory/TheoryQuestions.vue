@@ -139,8 +139,8 @@
 </template>
 <script>
 import CKEditor from 'ckeditor4-vue'
-import SetQuiz from './SetQuiz.vue'
 import Resource from '@/api/resource'
+import SetQuiz from './SetQuiz.vue'
 // import { VueEditor, Quill } from 'vue2-editor'
 // import { ImageDrop } from 'quill-image-drop-module'
 // import ImageResize from 'quill-image-resize-vue'//'quill-image-resize-module'

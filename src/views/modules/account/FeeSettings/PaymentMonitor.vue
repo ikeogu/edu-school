@@ -178,9 +178,9 @@ import {
 } from 'bootstrap-vue'
 import Ripple from 'vue-ripple-directive'
 import checkPermission from '@/utils/permission'
+import Resource from '@/api/resource'
 import SchoolFeePayments from '../FeePayments/SchoolFeePayments.vue'
 import StudentFeeDetails from './StudentFeeDetails.vue'
-import Resource from '@/api/resource'
 
 export default {
   components: {

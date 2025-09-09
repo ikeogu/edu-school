@@ -7,10 +7,10 @@
   </div>
 </template>
 <script>
-import DataAnalysis from './components/data_analysis.vue'
 import Schools from '@/views/modules/schools/index.vue'
 
 import Resource from '@/api/resource'
+import DataAnalysis from './components/data_analysis.vue'
 
 export default {
   components: {

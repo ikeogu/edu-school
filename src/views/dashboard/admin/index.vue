@@ -30,14 +30,14 @@
 import {
   BRow, BCol,
 } from 'bootstrap-vue'
-import DataAnalysis from './components/data_analysis.vue'
-import AdminChart from './components/admin_report_chart.vue'
 import Timeline from '@/views/modules/user/Timeline.vue'
 import Events from '@/views/modules/news-and-event/Calendar.vue'
 // import Revenue from './components/charts/Revenue.vue'
 // import Debtors from './components/charts/Debtors.vue'
 
 import Resource from '@/api/resource'
+import AdminChart from './components/admin_report_chart.vue'
+import DataAnalysis from './components/data_analysis.vue'
 
 export default {
   components: {
